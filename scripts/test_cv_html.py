@@ -11,13 +11,13 @@ SAMPLE = r"""\begin{document}
 \subsection{NIT Puducherry}\textbf{Research Fellow} \\ 2018 -- 2023
 \begin{itemize}\item Research and deployment.\end{itemize}
 \subsection{Patents}\begin{enumerate}\item Patent 123.\end{enumerate}
-\section*{Skills}\begin{itemize}\item Python, Azure ML.\end{itemize}
+\section*{Skills}\begin{itemize}\item Python, Azure ML.\item \href{https://example.com/credential}{\textbf{Verified Credential}}.\end{itemize}
 \end{document}"""
 
 class Conversion(unittest.TestCase):
     def test_preserves_contact_titles_skills_and_order(self):
         page=render(SAMPLE)
-        for value in ('Example Name','mailto:example@example.com','Research Fellow','2018 -- 2023','Python, Azure ML','Patent 123'):
+        for value in ('Example Name','mailto:example@example.com','Research Fellow','2018 -- 2023','Python, Azure ML','Patent 123','<a href="https://example.com/credential"><strong>Verified Credential</strong></a>'):
             self.assertIn(value,page)
         self.assertLess(page.index('NIT Puducherry'),page.index('<h3>Patents'))
         self.assertNotIn('<table',page)

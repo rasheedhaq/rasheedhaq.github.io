@@ -13,6 +13,8 @@ Professional portfolio, current CV, previous CV, and research archive.
 - [Plain HTML CV](index_ats.html)
 - [Public GitHub repository map](docs/github-repositories.md)
 - [CV update workflow](docs/cv-workflow.md)
+- [CV review notes](docs/cv-review.md)
+- [Private Microsoft 365 work-summary prompt](prompts/office-work-summary/COPILOT_PROMPT.md)
 
 ## Repository tree
 
@@ -24,6 +26,7 @@ rasheedhaq.github.io/
 ├── lab/                       # Selected project stories
 │   └── archive/index.html     # One self-contained research brief
 ├── cv/
+│   ├── archive/               # Preserved older dated CV pairs
 │   ├── index.html             # Download links and version dates
 │   ├── versions.json          # Source dates and SHA-256 checksums
 │   ├── latest/
@@ -33,8 +36,11 @@ rasheedhaq.github.io/
 │       ├── resume.tex
 │       └── resume.pdf
 ├── docs/
+│   ├── cv-review.md
 │   ├── cv-workflow.md
 │   └── github-repositories.md
+├── prompts/
+│   └── office-work-summary/   # Private, confidential work-summary prompt
 ├── scripts/
 │   ├── cv_html.py             # Plain CV generated from canonical LaTeX
 │   ├── test_cv_html.py

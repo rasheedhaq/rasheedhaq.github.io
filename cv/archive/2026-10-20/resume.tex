@@ -1,0 +1,223 @@
+\documentclass[a4paper,10pt]{article} 
+\usepackage[left=1.5cm,right=1cm,top=1.5cm,bottom=1cm]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titling}
+\usepackage{titlesec}
+\usepackage[style=english]{csquotes} 
+\usepackage{color}
+\usepackage{amsmath}
+\usepackage{fancyhdr}
+
+
+\fancyhf{}
+
+\setlist[itemize]{left=0.5cm,label={\tiny$\bullet$},itemsep=0.25ex}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titleformat{\subsection}[runin]{\bfseries}{}{0em}{}[:]
+\titlespacing*{\section}{0pt}{1.4ex plus .2ex}{.7ex}
+\titlespacing*{\subsection}{0pt}{1.2ex plus .2ex}{.5em}
+
+\ifdefined\pdfgentounicode
+\input{glyphtounicode}
+\pdfgentounicode=1
+\fi
+\setlength{\emergencystretch}{1em}
+\begin{document}
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\Huge\bfseries Rasheed Abdul Haq Kozhiparamban}
+	\end{center}
+	
+	\vspace{-2ex}
+	
+	\begin{center}
+		Email: \href{mailto:rasheedabdulhaq@gmail.com}{rasheedabdulhaq@gmail.com} \quad Phone: +91 94004 72727 \\
+Bengaluru, Karnataka, India \\
+LinkedIn: \href{https://www.linkedin.com/in/rasheedabdulhaq}{linkedin.com/in/rasheedabdulhaq} \\
+GitHub: \href{https://github.com/rasheedhaq}{github.com/rasheedhaq}
+	\end{center}
+	
+
+
+
+\section{Professional Summary}
+\begin{itemize}[left=0pt]
+\item Senior Machine Learning Engineer with a \textbf{Ph.D. in Artificial Intelligence} and \textbf{8+ years across AI research and applied ML}, specializing in industrial computer vision, time-series forecasting, virtual sensing, and enterprise generative AI.
+
+\item Experience across the ML lifecycle: data quality, model development, validation, deployment, \textbf{MLOps}, and human review. Hands-on with Python, PyTorch, TensorFlow, OpenCV, Azure ML, and AWS Bedrock.
+
+\item Co-inventor on \textbf{three granted Indian patents} and co-author of \textbf{five journal papers}, including IEEE and Springer publications.
+\end{itemize}
+	
+	\section{Education}
+	\begin{itemize}
+		\item \textbf{Ph.D.} in Artificial Intelligence (Deep Learning, Predictive Modeling \& Time-Series Forecasting), National Institute of Technology (NIT), Puducherry, India, 2018 -- 2024
+		\item \textbf{M.Tech} in Electronics Design Technology, National Institute of Electronics \& Information Technology (NIELIT), Calicut, India, 2012 -- 2014
+		\item \textbf{B.Tech} in Electronics and Communication Engineering, School of Engineering, CUSAT, Cochin, India, 2005 -- 2009
+	\end{itemize}
+	
+	\section{Experience}
+	
+\subsection{Chevron Engine, Bengaluru, India} 
+\textbf{Senior Machine Learning Engineer} \\
+\hfill \textbf{July 2025 -- Present} 
+
+\begin{itemize}
+\item Led the AI/ML handover of a \textbf{production drone-inspection platform} to an in-house team, defining data-readiness and knowledge-transfer criteria and supporting end-to-end \textbf{user acceptance testing (UAT)} through sign-off.
+
+\item Designed a two-stage component-segmentation and corrosion-detection pipeline to suppress background false positives; aligned independently versioned \textbf{Azure ML} endpoints, model registration, and inference orchestration. Supported production monitoring and serverless architecture simplification.
+
+\item Built high-resolution inspection workflows with overlapping tiles, prediction stitching, configurable class thresholds, and structured outputs; merged detections into continuous annotations for inspector review.
+
+\item Improved utility-asset segmentation through dataset audits, class-imbalance analysis, label refinement, and preprocessing reviews; established annotation standards and subject matter expert (SME) validation gates.
+
+\item Delivered worker detection and contributed to safety video analytics covering activity recognition, personal protective equipment (PPE), camera placement, and occlusion; packaged a \textbf{YOLO11 fire-and-smoke model} for edge testing.
+
+\item Built a physics-based \textbf{thermal tank-level estimation prototype} using radiometric calibration and temperature-gradient analysis; delivered a web demo with weak-signal handling. Ground-truth validation remains pending.
+
+\item Contributed sensor-data integration and annotated inspection outputs to \textbf{digital twin} workflows for condition monitoring and planning; advised on change-detection methods, user-triggered inference, and production cost and licensing considerations.
+
+\item Evaluated and shortlisted computer vision vendors for environmental, health, and safety (EHS), assessing accuracy, latency, hazardous-area certifications (ATEX/IECEx), edge readiness, privacy, and workflow integration.
+
+\item Authored an annotation handbook and architecture/training references; co-authored CV deployment guidelines on risk-based metrics, verification, and lifecycle governance. Led planning, knowledge transfer, stakeholder demos, SME reviews, and structured Senior ML Engineer interviews.
+\end{itemize}	
+	
+	
+\subsection{SONY, Bengaluru, India}
+\textbf{Lead AI/ML Engineer} \\
+\hfill \textbf{April 2025 -- June 2025} (3-month contract engagement)
+\begin{itemize}
+	\item Built secure \textbf{RAG pipelines} using AWS Bedrock and Claude with enterprise data from \textbf{SharePoint and Confluence} via MCP, with source citations and retrieval restricted to enterprise knowledge sources.
+	\item Integrated and tuned \textbf{Jira/Confluence MCP clients}, using AWS Secrets Manager for token-based access and validating source scope parameters.
+	\item Developed \textbf{LLM tools for task analysis} and automated risk scanners, streamlining deployments across Windows and AWS EC2 environments.
+\end{itemize}	
+	
+	
+
+\subsection{DIMAAG-AI, Bengaluru, Karnataka, India}
+\textbf{Senior Software Engineer AI/ML} \\
+\hfill \textbf{February 2023 -- February 2025} (2 years 1 month)
+\begin{itemize}
+\item Developed production computer vision pipelines for industrial and agricultural applications using \textbf{YOLOv8}, segmentation models (U-Net, DeepLabV3, PSPNet), and vision-language models.
+
+\item Implemented real-time action recognition with \textbf{SlowFast}; validated camera field of view using feature matching, optical flow, and statistical comparisons.
+
+\item Processed \textbf{3D point clouds} for segmentation and feature extraction; applied Random Forest, Gradient Boosting, and MLP classifiers to structured prediction tasks.
+
+\item Improved dataset quality through image clustering, augmentation, statistical analysis, geometric transformations, and hyperparameter tuning.
+
+\item Built PDF retrieval and \textbf{RAG} workflows with FAISS, Pinecone, and LangChain, including structured extraction, SOP summarization, multi-step LLM workflows, and role-based access.
+
+\item Used \textbf{Azure ML} and Azure AI services for training and deployment, with \textbf{MLflow} for experiment tracking and model versioning; led experiments and mentored junior engineers.
+\end{itemize}
+
+	
+\subsection{National Institute of Technology, Puducherry, India}
+\textbf{Senior Research Fellow} \\
+\hfill \textbf{July 2018 -- January 2023} (4 years 7 months)
+\begin{itemize}
+\item Developed \textbf{virtual sensing} and multivariate time-series forecasting for aquaculture water quality using LSTM, GRU, bidirectional, hybrid CNN-LSTM/CNN-GRU, and attention-based models.
+
+\item Evaluated forecasting accuracy and computational efficiency through hyperparameter optimization and experiments on aquaculture datasets.
+
+\item Built an \textbf{IoT-based low-cost monitoring system} and dissolved-oxygen estimation models using sensor data to reduce reliance on expensive physical sensors.
+
+\item Co-authored peer-reviewed publications and co-invented patented virtual-sensing and hybrid prediction methods; resulting publications and grants are listed below.
+\end{itemize}
+	
+\subsection{Patents}
+\begin{enumerate}
+	\item {Rasheed Abdul Haq K. P. and Harigovindan V. P. }, \enquote{VIRTUAL SENSING SYSTEM FOR WATER QUALITY MONITORING AND METHOD THEREOF}, Indian Patent No.: 397595, Date of Grant: May 25, 2022.
+	\item {Rasheed Abdul Haq K. P. and Harigovindan V. P. }, \enquote{DEEP LEARNING BASED VIRTUAL SENSING METHOD AND SYSTEM FOR LOW-COST AQUACULTURE WATER QUALITY MONITORING}, Indian Patent No.: 552671, Date of Grant: October 21, 2024.	
+	\item {Rasheed Abdul Haq K. P. and Harigovindan V. P. }, \enquote{HYBRID DEEP LEARNING BASED METHOD AND SYSTEM FOR AQUACULTURE WATER QUALITY PREDICTION}, Indian Patent No.: 579506, Date of Grant: January 30, 2026.	
+	
+\end{enumerate}
+
+
+\subsection{Publications}
+\begin{enumerate}
+	\item Rasheed Abdul Haq K. P. and Harigovindan V. P. \enquote{Deep Learning Enhanced Virtual Sensing: A Cost-Effective Approach for Water Quality Monitoring in Aquaculture} \textit{IEEE Transactions on AgriFood Electronics}, June 2025.
+	\item Rasheed Abdul Haq K. P. and Harigovindan V. P., \enquote{Water Quality Prediction for Smart Aquaculture Using Hybrid Deep Learning Models}, \textit{IEEE Access}, vol. 10, pp. 60078-60098, June 2022. 
+	\item Rasheed Abdul Haq K. P. and Harigovindan V. P., \enquote{Water Quality Prediction System based on Adam Optimised LSTM Neural Network for Aquaculture: A Case Study in Kerala, India}, \textit{J. Inst. Eng. India Ser. B}, \textit{Springer}, 103, 2177--2188, October 2022.    
+	\item Rasheed Abdul Haq K. P. and Harigovindan V. P., \enquote{Accurate Dissolved Oxygen Prediction for Aquaculture Using Stacked Ensemble Machine Learning Model},  \textit{Natl. Acad. Sci. Lett.}, \textit{Springer}, 46, 203--207, January 2023. 
+	\item Rahul Gandh D, Harigovindan V P, Rasheed Abdul Haq K P, and Amrtha Bhide, \enquote{Attention-driven LSTM and GRU deep learning techniques for precise water quality prediction in smart aquaculture}, \textit{Aquaculture International}, vol. 32, pp. 8455--8478, 2024. \href{https://doi.org/10.1007/s10499-024-01574-5}{doi:10.1007/s10499-024-01574-5}.
+\end{enumerate}
+
+\subsection{MEA Engineering College, Perinthalmanna, Kerala, India}
+\textbf{Assistant Professor, Department of ECE} \\
+\hfill \textbf{June 2015 -- July 2018} (3 years 1 month)
+
+\begin{itemize}
+\item Taught undergraduate and postgraduate electronics courses, including Digital Signal Processing, Signals \& Systems, Digital System Design, and Communication Systems; developed course and laboratory materials for the KTU curriculum transition.
+
+\item Mentored students, guided embedded/wireless projects, coordinated seminars and project assessments, and served as an external laboratory examiner. Built spreadsheet-based attendance and academic-performance tracking tools.
+\end{itemize}
+
+\subsection{Way in Electronic Solutions, Calicut, India}
+\textbf{Founder \& Senior Embedded Software Engineer} \\
+\hfill \textbf{August 2014 -- June 2017} (2 years 11 months; part-time alongside teaching from June 2015)
+
+\begin{itemize}
+\item Co-founded an embedded systems startup and led requirements, architecture, firmware, hardware integration, testing, deployment, and customer support for industrial automation and monitoring products.
+
+\item Developed parking guidance, ultrasound probe testing, security, digital signage, and animal-health monitoring solutions using \textbf{Embedded C}, 8051, Raspberry Pi, Linux, RS-485/UART, and sensor interfaces.
+
+\item Built web monitoring interfaces with PHP, MySQL, JavaScript, and HTML/CSS; authored design documents, coding standards, technical proposals, and customer presentations.
+\end{itemize}
+
+\subsection{M. N. Dastur \& Co. (P) Ltd., Bengaluru, India}
+\textbf{DSP Intern (Embedded Image Processing)} \\
+\hfill \textbf{September 2013 -- July 2014} (11 months)
+
+\begin{itemize}
+\item Developed an \textbf{Automatic Number Plate Recognition (ANPR)} pipeline for Indian vehicles using MATLAB, OpenCV, and C++, covering plate localization, character segmentation, OCR, and SVM classification.
+
+\item Implemented image preprocessing and geometric correction, then ported and evaluated the pipeline on Ubuntu Linux and an ARM-based \textbf{BeagleBoard-xM}; documented prototype results and deployment challenges.
+\end{itemize}
+
+
+\subsection{Bharti Airtel Ltd., Kerala, India}
+\textbf{Network Surveillance Engineer} \\
+\hfill \textbf{January 2010 -- February 2012}  (2 years 2 months)
+
+\begin{itemize}
+\item Monitored telecom network health, service availability, alarms, and KPIs through OMC-R tools; investigated faults and coordinated root-cause analysis with field engineers and vendors.
+
+\item Managed alarm escalations, planned outages, preventive maintenance, and remote troubleshooting; analyzed trends and produced operational reliability reports.
+\end{itemize}
+
+\section{Personal AI Projects}
+\subsection{Arogyamitra — AI medical triage assistant for Telegram (Kerala, India)} \hfill \textbf{2025} \\
+\textit{LLM-driven chatbot that collects demographics and symptoms, triages risk, and recommends specialists.}
+\begin{itemize}
+	\item Delivered production-ready Telegram bot with structured multi-field demographic and symptom collection.
+	\item Implemented multi-provider LLM fallback and persistent rate-limit tracking for robust uptime.
+	\item Built precise doctor-matching with exclude-keyword logic to prevent misclassification.
+\end{itemize}
+\textit{Stack: Python, python-telegram-bot, Groq (LLM), OpenRouter/Gemini, HuggingFace, CSV (data), Railway (deployment)}
+\textit{Links: \href{https://github.com/rasheedhaq/arogy_bot}{GitHub} \;|\; \href{https://t.me/arogyamitr_bot}{Demo}}
+
+
+\section*{Skills}
+\begin{itemize}
+	\item \textbf{Programming Languages:} Python, C++, MATLAB
+	
+	\item \textbf{AI/ML Expertise:} Predictive Modeling, Time-Series Forecasting, Statistical Learning, Machine Learning, Deep Learning, Computer Vision, Thermal Image Analysis, Instance Segmentation, Change Detection, Vision-Language Models, Digital Twins, NLP, Generative AI, LLMs, Retrieval-Augmented Generation (RAG), Agentic AI
+	
+	\item \textbf{Libraries/Frameworks:} PyTorch, TensorFlow, Keras, Scikit-Learn, OpenCV, YOLOv8/YOLO11, PyTorchVideo, Hugging Face Transformers, LangChain, NumPy, Pandas, Matplotlib, NLTK, spaCy
+	
+	\item \textbf{MLOps \& Cloud:} Azure ML, Managed Endpoints, Model Registry, Multi-model Orchestration, Azure Functions, Azure AI Services, AWS Bedrock, MLflow, Git
+	
+	\item \textbf{Vector Databases \& Retrieval:} FAISS, Pinecone
+	
+	\item \textbf{Operating Systems:} Linux, Windows
+	
+	\item \textbf{Professional Skills:} Technical Leadership, Cross-functional Collaboration, Technical Mentoring, Stakeholder Communication, Annotation Standards, Model Verification, UAT, Technical Documentation
+\end{itemize}
+	
+
+	
+\end{document}

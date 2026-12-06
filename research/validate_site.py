@@ -62,10 +62,23 @@ def validate(root=ROOT):
             errors.append((str(pdf), 'Unreadable PDF: ' + str(error)))
     versions = root / 'cv/versions.json'
     if versions.exists():
-        for version, metadata in json.loads(versions.read_text()).items():
+        manifest = json.loads(versions.read_text())
+        current = [(name, name, metadata) for name, metadata in manifest.items() if name in {'latest', 'previous'}]
+        archived = [(entry.get('archive_path'), 'archive', entry) for entry in manifest.get('archive', [])]
+        for path_part, version, metadata in current + archived:
+            if not path_part:
+                errors.append((str(versions), 'Archived CV entry is missing archive_path'))
+                continue
             for extension, key in [('tex', 'source_sha256'), ('pdf', 'pdf_sha256')]:
-                path = root / 'cv' / version / ('resume.' + extension)
-                if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest() != metadata[key]:
+                path = root / 'cv' / path_part / ('resume.' + extension)
+                if path.exists():
+                    data = path.read_bytes()
+                    if extension == 'tex':
+                        data = data.replace(b'\r\n', b'\n').replace(b'\r', b'\n')
+                    digest = hashlib.sha256(data).hexdigest()
+                else:
+                    digest = None
+                if digest != metadata.get(key):
                     errors.append((str(path), 'CV checksum mismatch'))
     archive = root / 'lab/archive'
     if archive.exists():

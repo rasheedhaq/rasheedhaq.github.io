@@ -45,7 +45,10 @@ class Retention(unittest.TestCase):
             sync('12NOV2026', 'November')
             self.assertEqual((root/'cv/previous/resume.tex').read_text(), 'October revised')
             self.assertEqual((root/'cv/latest/resume.tex').read_text(), 'November')
-            self.assertEqual(len(list((root/'cv').glob('*/resume.tex'))), 2)
+            self.assertEqual((root/'cv/archive/2026-08/resume.tex').read_text(), 'August')
+            self.assertEqual((root/'cv/archive/2026-10/resume.tex').read_text(), 'October revised')
+            self.assertEqual(len(list((root/'cv/latest').glob('resume.tex'))), 1)
+            self.assertEqual(len(list((root/'cv/previous').glob('resume.tex'))), 1)
             with self.assertRaises(ValueError):
                 sync('04AUG2026', 'Old')
             sync('12NOV2026_r02', 'November revised')
@@ -54,6 +57,10 @@ class Retention(unittest.TestCase):
             metadata = json.loads((root/'cv/versions.json').read_text())
             self.assertEqual(metadata['latest']['date'], '2026-11-12')
             self.assertEqual(metadata['previous']['date'], '2026-10-12')
+
+    def test_month_filename_accepts_explicit_date(self):
+        source = Path('Rasheed_Abdul_Haq_AI_ML_Resume_Dec_2026.tex')
+        self.assertEqual(module.parse_date(source, '2026-12-06'), '2026-12-06')
 
 if __name__ == '__main__':
     unittest.main()

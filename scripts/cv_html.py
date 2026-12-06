@@ -13,10 +13,10 @@ def inline(text):
         url, label = match.groups()
         if not url.startswith(('https://', 'http://', 'mailto:', 'tel:')):
             raise ValueError('Unsupported CV link scheme')
-        links.append('<a href="' + html.escape(url, quote=True) + '">' + html.escape(label) + '</a>')
+        links.append('<a href="' + html.escape(url, quote=True) + '">' + inline(label) + '</a>')
         return f'LINKTOKEN{len(links)-1}TOKEN'
 
-    text = re.sub(r'\\href\{([^{}]*)\}\{([^{}]*)\}', link, text)
+    text = re.sub(r'\\href\{([^{}]*)\}\{((?:[^{}]|\\[A-Za-z]+\{[^{}]*\})*)\}', link, text)
     for before, after in ((r'\&', '&'), (r'\%', '%'), (r'\_', '_'), (r'\hfill', ''), (r'\quad', ' | ')):
         text = text.replace(before, after)
     text = text.replace('\\\\', 'BREAKTOKEN')
@@ -53,6 +53,7 @@ def block(text):
 def render(source):
     body = source.split(r'\begin{document}', 1)[1].split(r'\end{document}', 1)[0]
     body = re.sub(r'(?<!\\)%[^\n]*', '', body)
+    body = re.sub(r'\\Needspace\{[^{}]*\}', '', body)
     first = re.search(r'\\section\*?\{', body)
     if not first:
         raise ValueError('No CV sections found')

@@ -1,29 +1,27 @@
 \documentclass[a4paper,10pt]{article} 
-\usepackage[left=1.5cm,right=1cm,top=1.5cm,bottom=1cm]{geometry}
+\usepackage[left=1.45cm,right=1.45cm,top=1.3cm,bottom=1.2cm]{geometry}
 \usepackage{enumitem}
-\usepackage{hyperref}
+\usepackage[hidelinks]{hyperref}
 \usepackage{titling}
 \usepackage{titlesec}
 \usepackage[style=english]{csquotes} 
 \usepackage{color}
 \usepackage{amsmath}
 \usepackage{fancyhdr}
+\usepackage{needspace}
 
 
 \fancyhf{}
 
-\setlist[itemize]{left=0.5cm,label={\tiny$\bullet$},itemsep=0.25ex}
+\setlist[itemize]{left=0.5cm,label={\tiny$\bullet$},itemsep=0.2ex,topsep=0.35ex,parsep=0pt,partopsep=0pt}
 
 \titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
 \titleformat{\subsection}[runin]{\bfseries}{}{0em}{}[:]
-\titlespacing*{\section}{0pt}{1.4ex plus .2ex}{.7ex}
-\titlespacing*{\subsection}{0pt}{1.2ex plus .2ex}{.5em}
 
-\ifdefined\pdfgentounicode
-\input{glyphtounicode}
-\pdfgentounicode=1
-\fi
-\setlength{\emergencystretch}{1em}
+\setlength{\emergencystretch}{2.5em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
 \begin{document}
 	\pagestyle{empty}
 	
@@ -41,77 +39,62 @@ GitHub: \href{https://github.com/rasheedhaq}{github.com/rasheedhaq}
 	\end{center}
 	
 
-
-
-\section{Professional Summary}
+\section{Summary}
 \begin{itemize}[left=0pt]
-\item Senior Machine Learning Engineer with a \textbf{Ph.D. in Artificial Intelligence} and \textbf{8+ years across AI research and applied ML}, specializing in industrial computer vision, time-series forecasting, virtual sensing, and enterprise generative AI.
-
-\item Experience across the ML lifecycle: data quality, model development, validation, deployment, \textbf{MLOps}, and human review. Hands-on with Python, PyTorch, TensorFlow, OpenCV, Azure ML, and AWS Bedrock.
-
-\item Co-inventor on \textbf{three granted Indian patents} and co-author of \textbf{five journal papers}, including IEEE and Springer publications.
+	\item Senior AI/ML Engineer with a Ph.D. in Electronics and Communication Engineering focused on Artificial Intelligence, and 8+ years of AI/ML experience in AI research and applied machine learning, specialising in Computer Vision, Industrial AI, Generative AI, Predictive Analytics, and Time-Series Forecasting.
+	\item Experienced in end-to-end AI solution development, including data engineering, feature engineering, model development, validation, MLOps, cloud deployment, inference orchestration, and production monitoring.
+	\item Proficient in Python, PyTorch, TensorFlow, OpenCV, YOLO, Azure Machine Learning, AWS Bedrock, LLMs, and Retrieval-Augmented Generation (RAG).
+	\item Author of peer-reviewed research and named inventor on three Indian patents granted under NIT Puducherry research.
 \end{itemize}
 	
 	\section{Education}
 	\begin{itemize}
-		\item \textbf{Ph.D.} in Artificial Intelligence (Deep Learning, Predictive Modeling \& Time-Series Forecasting), National Institute of Technology (NIT), Puducherry, India, 2018 -- 2024
+		\item \textbf{Ph.D.} in Electronics and Communication Engineering (AI, Deep Learning, Predictive Modeling \& Time-Series Forecasting), National Institute of Technology (NIT), Puducherry, India, 2018 -- 2024
 		\item \textbf{M.Tech} in Electronics Design Technology, National Institute of Electronics \& Information Technology (NIELIT), Calicut, India, 2012 -- 2014
 		\item \textbf{B.Tech} in Electronics and Communication Engineering, School of Engineering, CUSAT, Cochin, India, 2005 -- 2009
 	\end{itemize}
 	
-	\section{Experience}
+
+\section{Experience}
 	
-\subsection{Chevron Engine, Bengaluru, India} 
+\subsection{Chevron, Bengaluru, India}
 \textbf{Senior Machine Learning Engineer} \\
 \hfill \textbf{July 2025 -- Present} 
 
 \begin{itemize}
-\item Led the AI/ML handover of a \textbf{production drone-inspection platform} to an in-house team, defining data-readiness and knowledge-transfer criteria and supporting end-to-end \textbf{user acceptance testing (UAT)} through sign-off.
-
-\item Designed a two-stage component-segmentation and corrosion-detection pipeline to suppress background false positives; aligned independently versioned \textbf{Azure ML} endpoints, model registration, and inference orchestration. Supported production monitoring and serverless architecture simplification.
-
-\item Built high-resolution inspection workflows with overlapping tiles, prediction stitching, configurable class thresholds, and structured outputs; merged detections into continuous annotations for inspector review.
-
-\item Improved utility-asset segmentation through dataset audits, class-imbalance analysis, label refinement, and preprocessing reviews; established annotation standards and subject matter expert (SME) validation gates.
-
-\item Delivered worker detection and contributed to safety video analytics covering activity recognition, personal protective equipment (PPE), camera placement, and occlusion; packaged a \textbf{YOLO11 fire-and-smoke model} for edge testing.
-
-\item Built a physics-based \textbf{thermal tank-level estimation prototype} using radiometric calibration and temperature-gradient analysis; delivered a web demo with weak-signal handling. Ground-truth validation remains pending.
-
-\item Contributed sensor-data integration and annotated inspection outputs to \textbf{digital twin} workflows for condition monitoring and planning; advised on change-detection methods, user-triggered inference, and production cost and licensing considerations.
-
-\item Evaluated and shortlisted computer vision vendors for environmental, health, and safety (EHS), assessing accuracy, latency, hazardous-area certifications (ATEX/IECEx), edge readiness, privacy, and workflow integration.
-
-\item Authored an annotation handbook and architecture/training references; co-authored CV deployment guidelines on risk-based metrics, verification, and lifecycle governance. Led planning, knowledge transfer, stakeholder demos, SME reviews, and structured Senior ML Engineer interviews.
+	\item Developed production computer-vision solutions for industrial inspection, asset integrity, and worker safety across data preparation, annotation, model development, validation, deployment, and human review.
+	\item Led handover of an inspection ML solution, defining data-readiness and knowledge-transfer criteria and supporting user acceptance testing through sign-off; contributed to deployment simplification.
+	\item Designed multi-stage segmentation and defect-detection workflows using independently versioned \textbf{Azure ML} endpoints, inference orchestration, and production monitoring.
+	\item Built large-image inspection workflows using tiled inference, prediction stitching, configurable thresholds, and structured annotations for reviewer evaluation.
+	\item Improved model quality through dataset and class-imbalance audits, annotation reviews, preprocessing recommendations, and labeling and validation standards.
+	\item Developed safety-focused video analytics and packaged an object-detection model for edge-device evaluation.
+	\item Contributed to \textbf{digital twin} initiatives and built a physics-based thermal-estimation prototype with a web demonstration; ground-truth validation remains pending.
+	\item Produced technical and training guidance, co-authored model deployment standards, and led knowledge transfer, planning, demonstrations, and cross-functional model reviews.
 \end{itemize}	
 	
 	
-\subsection{SONY, Bengaluru, India}
+\subsection{Sony, Bengaluru, India}
 \textbf{Lead AI/ML Engineer} \\
 \hfill \textbf{April 2025 -- June 2025} (3-month contract engagement)
 \begin{itemize}
-	\item Built secure \textbf{RAG pipelines} using AWS Bedrock and Claude with enterprise data from \textbf{SharePoint and Confluence} via MCP, with source citations and retrieval restricted to enterprise knowledge sources.
-	\item Integrated and tuned \textbf{Jira/Confluence MCP clients}, using AWS Secrets Manager for token-based access and validating source scope parameters.
-	\item Developed \textbf{LLM tools for task analysis} and automated risk scanners, streamlining deployments across Windows and AWS EC2 environments.
+	\item Built secure \textbf{Retrieval-Augmented Generation (RAG)} workflows using AWS Bedrock and Claude across enterprise knowledge sources, emphasizing source attribution and controlled data access.
+	\item Integrated Model Context Protocol (MCP) connectors and managed credentials with AWS Secrets Manager to support controlled enterprise retrieval workflows.
+	\item Developed LLM task-analysis utilities and deployment automation for workstation and cloud environments.
 \end{itemize}	
 	
 	
 
+\Needspace{12\baselineskip}
 \subsection{DIMAAG-AI, Bengaluru, Karnataka, India}
 \textbf{Senior Software Engineer AI/ML} \\
 \hfill \textbf{February 2023 -- February 2025} (2 years 1 month)
 \begin{itemize}
-\item Developed production computer vision pipelines for industrial and agricultural applications using \textbf{YOLOv8}, segmentation models (U-Net, DeepLabV3, PSPNet), and vision-language models.
-
-\item Implemented real-time action recognition with \textbf{SlowFast}; validated camera field of view using feature matching, optical flow, and statistical comparisons.
-
-\item Processed \textbf{3D point clouds} for segmentation and feature extraction; applied Random Forest, Gradient Boosting, and MLP classifiers to structured prediction tasks.
-
-\item Improved dataset quality through image clustering, augmentation, statistical analysis, geometric transformations, and hyperparameter tuning.
-
-\item Built PDF retrieval and \textbf{RAG} workflows with FAISS, Pinecone, and LangChain, including structured extraction, SOP summarization, multi-step LLM workflows, and role-based access.
-
-\item Used \textbf{Azure ML} and Azure AI services for training and deployment, with \textbf{MLflow} for experiment tracking and model versioning; led experiments and mentored junior engineers.
+	\item Developed computer-vision solutions for object detection, segmentation, action recognition, and video analytics using YOLO, SlowFast, and segmentation architectures.
+	\item Built camera-alignment and image-analysis workflows using feature matching, optical flow, statistical methods, and 3D point-cloud processing.
+	\item Applied classical machine-learning classifiers, data-quality reviews, augmentation, and hyperparameter tuning across project datasets.
+	\item Developed PDF information-extraction and \textbf{RAG} workflows with FAISS, Pinecone, and LangChain, including structured outputs and access controls.
+	\item Used Azure AI services and \textbf{MLflow} for model development, experiment tracking, versioning, and deployment workflows.
+	\item Collaborated across teams and mentored engineers on model experiments and deep-learning practices.
 \end{itemize}
 
 	
@@ -119,13 +102,16 @@ GitHub: \href{https://github.com/rasheedhaq}{github.com/rasheedhaq}
 \textbf{Senior Research Fellow} \\
 \hfill \textbf{July 2018 -- January 2023} (4 years 7 months)
 \begin{itemize}
-\item Developed \textbf{virtual sensing} and multivariate time-series forecasting for aquaculture water quality using LSTM, GRU, bidirectional, hybrid CNN-LSTM/CNN-GRU, and attention-based models.
+\item Researched virtual sensing and multivariate time-series prediction for aquaculture water quality using low-cost sensors and IoT monitoring.
+\item Developed and evaluated LSTM, GRU, Bi-LSTM, CNN-LSTM, and CNN-GRU models, including attention mechanisms, on ADAK and MAC datasets.
+\item Built dissolved-oxygen estimates from lower-cost sensor inputs.
+\end{itemize}
 
-\item Evaluated forecasting accuracy and computational efficiency through hyperparameter optimization and experiments on aquaculture datasets.
-
-\item Built an \textbf{IoT-based low-cost monitoring system} and dissolved-oxygen estimation models using sensor data to reduce reliance on expensive physical sensors.
-
-\item Co-authored peer-reviewed publications and co-invented patented virtual-sensing and hybrid prediction methods; resulting publications and grants are listed below.
+\textbf{Microsoft AI for Earth Grant Awardee (USD 15,000 Azure Compute Credits)} \hfill \textbf{2021--2022}\\
+\textit{Project: Deep Learning Based Efficient Water Quality Monitoring and Prediction System for Aquaculture}
+\begin{itemize}
+	\item Jointly developed and submitted the successful grant proposal with the Project PI, securing USD 15,000 in Microsoft Azure cloud compute credits for AI research.
+	\item Developed and evaluated LSTM, GRU, CNN and hybrid deep-learning models for multivariate time-series forecasting and virtual sensing using ADAK and MAC water-quality datasets.
 \end{itemize}
 	
 \subsection{Patents}
@@ -151,21 +137,21 @@ GitHub: \href{https://github.com/rasheedhaq}{github.com/rasheedhaq}
 \hfill \textbf{June 2015 -- July 2018} (3 years 1 month)
 
 \begin{itemize}
-\item Taught undergraduate and postgraduate electronics courses, including Digital Signal Processing, Signals \& Systems, Digital System Design, and Communication Systems; developed course and laboratory materials for the KTU curriculum transition.
 
-\item Mentored students, guided embedded/wireless projects, coordinated seminars and project assessments, and served as an external laboratory examiner. Built spreadsheet-based attendance and academic-performance tracking tools.
+\item Taught undergraduate and postgraduate electronics and communications courses; developed course materials and supported the transition to the APJ Abdul Kalam Technological University curriculum.
+\item Mentored students and coordinated projects, seminars, laboratory assessments, and academic tracking.
+
 \end{itemize}
 
+\Needspace{9\baselineskip}
 \subsection{Way in Electronic Solutions, Calicut, India}
 \textbf{Founder \& Senior Embedded Software Engineer} \\
-\hfill \textbf{August 2014 -- June 2017} (2 years 11 months; part-time alongside teaching from June 2015)
+\hfill \textbf{August 2014 -- June 2017 (Part-time while serving as Assistant Professor)} (2 years 11 months)
 
 \begin{itemize}
-\item Co-founded an embedded systems startup and led requirements, architecture, firmware, hardware integration, testing, deployment, and customer support for industrial automation and monitoring products.
-
-\item Developed parking guidance, ultrasound probe testing, security, digital signage, and animal-health monitoring solutions using \textbf{Embedded C}, 8051, Raspberry Pi, Linux, RS-485/UART, and sensor interfaces.
-
-\item Built web monitoring interfaces with PHP, MySQL, JavaScript, and HTML/CSS; authored design documents, coding standards, technical proposals, and customer presentations.
+\item Founded and led an embedded-systems practice, taking solutions from requirements and architecture through firmware, integration, testing, documentation, and deployment.
+\item Delivered embedded products and monitoring applications using Embedded C, 8051, Raspberry Pi, Linux, PHP, MySQL, and JavaScript.
+\item Prepared technical designs and proposals and worked with customers and multidisciplinary teams to deliver engineering solutions.
 \end{itemize}
 
 \subsection{M. N. Dastur \& Co. (P) Ltd., Bengaluru, India}
@@ -173,9 +159,8 @@ GitHub: \href{https://github.com/rasheedhaq}{github.com/rasheedhaq}
 \hfill \textbf{September 2013 -- July 2014} (11 months)
 
 \begin{itemize}
-\item Developed an \textbf{Automatic Number Plate Recognition (ANPR)} pipeline for Indian vehicles using MATLAB, OpenCV, and C++, covering plate localization, character segmentation, OCR, and SVM classification.
-
-\item Implemented image preprocessing and geometric correction, then ported and evaluated the pipeline on Ubuntu Linux and an ARM-based \textbf{BeagleBoard-xM}; documented prototype results and deployment challenges.
+\item Developed an automatic number-plate recognition prototype using image processing, OCR, and SVM classification with MATLAB, OpenCV, and C++.
+\item Ported and evaluated the implementation on an ARM-based BeagleBoard-xM platform and documented the work.
 \end{itemize}
 
 
@@ -184,24 +169,26 @@ GitHub: \href{https://github.com/rasheedhaq}{github.com/rasheedhaq}
 \hfill \textbf{January 2010 -- February 2012}  (2 years 2 months)
 
 \begin{itemize}
-\item Monitored telecom network health, service availability, alarms, and KPIs through OMC-R tools; investigated faults and coordinated root-cause analysis with field engineers and vendors.
-
-\item Managed alarm escalations, planned outages, preventive maintenance, and remote troubleshooting; analyzed trends and produced operational reliability reports.
+\item Monitored telecom network availability, alarms, and performance indicators; investigated faults and coordinated resolution with field and operations teams.
+\item Coordinated planned maintenance and outages, escalated incidents, and prepared operational reports supporting network reliability.
 \end{itemize}
 
-\section{Personal AI Projects}
-\subsection{Arogyamitra — AI medical triage assistant for Telegram (Kerala, India)} \hfill \textbf{2025} \\
-\textit{LLM-driven chatbot that collects demographics and symptoms, triages risk, and recommends specialists.}
+	\section{Certifications}
 \begin{itemize}
-	\item Delivered production-ready Telegram bot with structured multi-field demographic and symptom collection.
-	\item Implemented multi-provider LLM fallback and persistent rate-limit tracking for robust uptime.
-	\item Built precise doctor-matching with exclude-keyword logic to prevent misclassification.
+\item \href{https://www.udacity.com/certificate/e/b0510a08-7506-11f1-8c97-d7f50e72c009}{\textbf{Machine Learning DevOps Engineer}} -- Udacity Nanodegree, December 1, 2026.
+
+\item \href{https://www.udacity.com/certificate/lp/74d05cc2-646b-4315-8de9-dd1b1f67e940}{\textbf{Chevron Updated MLEDP}} -- Udacity program completion, November 28, 2026.
+\item \href{https://www.udacity.com/certificate/lp/be5de556-e5fa-42cb-99e3-fb0b378784d8}{\textbf{Chevron Machine Learning Engineer}} -- Udacity program completion, December 1, 2026.
+
+\item \href{https://www.udacity.com/certificate/e/903c53ac-ea2d-11f1-8f92-b7da23d095d9}{\textbf{Chevron Deploying a Scalable ML Pipeline in Production}} -- Udacity course completion, November 28, 2026.
+\item \href{https://www.udacity.com/certificate/e/9320c1ec-ea2e-11f1-8eef-07bae5f9ad03}{\textbf{Chevron ML Model Scoring and Monitoring}} -- Udacity course completion, November 28, 2026.
+\item \href{https://www.udacity.com/certificate/e/bf855e4c-df42-11f1-a3bb-eb0c5ed88361}{\textbf{Chevron Building a Reproducible Model Workflow}} -- Udacity course completion, November 27, 2026.
+
+
+
 \end{itemize}
-\textit{Stack: Python, python-telegram-bot, Groq (LLM), OpenRouter/Gemini, HuggingFace, CSV (data), Railway (deployment)}
-\textit{Links: \href{https://github.com/rasheedhaq/arogy_bot}{GitHub} \;|\; \href{https://t.me/arogyamitr_bot}{Demo}}
 
-
-\section*{Skills}
+\section{Skills}
 \begin{itemize}
 	\item \textbf{Programming Languages:} Python, C++, MATLAB
 	
@@ -209,7 +196,7 @@ GitHub: \href{https://github.com/rasheedhaq}{github.com/rasheedhaq}
 	
 	\item \textbf{Libraries/Frameworks:} PyTorch, TensorFlow, Keras, Scikit-Learn, OpenCV, YOLOv8/YOLO11, PyTorchVideo, Hugging Face Transformers, LangChain, NumPy, Pandas, Matplotlib, NLTK, spaCy
 	
-	\item \textbf{MLOps \& Cloud:} Azure ML, Managed Endpoints, Model Registry, Multi-model Orchestration, Azure Functions, Azure AI Services, AWS Bedrock, MLflow, Git
+	\item \textbf{MLOps \& Cloud:} Azure ML, Managed Endpoints, Model Registry, Multi-model Orchestration, Azure Functions, Azure AI Services, AWS Bedrock, MLflow, Git, Machine Learning DevOps, reproducible ML workflows, production ML pipelines, model scoring, model monitoring
 	
 	\item \textbf{Vector Databases \& Retrieval:} FAISS, Pinecone
 	
@@ -217,7 +204,21 @@ GitHub: \href{https://github.com/rasheedhaq}{github.com/rasheedhaq}
 	
 	\item \textbf{Professional Skills:} Technical Leadership, Cross-functional Collaboration, Technical Mentoring, Stakeholder Communication, Annotation Standards, Model Verification, UAT, Technical Documentation
 \end{itemize}
-	
 
-	
+\section{Personal Projects}
+\subsection{Arogyamitra -- AI medical triage assistant for Telegram (Kerala, India)} \hfill \textbf{2025} \\
+\textit{LLM-driven chatbot that collects demographics and symptoms, triages risk, and recommends specialists.}
+\begin{itemize}
+	\item Delivered production-ready Telegram bot with structured multi-field demographic and symptom collection.
+	\item Implemented multi-provider LLM fallback and persistent rate-limit tracking for robust uptime.
+	\item Built precise doctor-matching with exclude-keyword logic to prevent misclassification.
+\end{itemize}
+\textit{Stack: Python, python-telegram-bot, Groq (LLM), OpenRouter/Gemini, HuggingFace, CSV (data), SQLite (planned), Railway (deployment)}
+\textit{Links: \href{https://github.com/rasheedhaq/arogy_bot}{GitHub} \;|\; \href{https://t.me/arogyamitr_bot}{Demo}}
+
+
+
+
+
+
 \end{document}

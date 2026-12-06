@@ -10,8 +10,8 @@
       "evidence_ids": [
         "E101"
       ],
-      "scholar_citations": 218,
-      "citation_checked": "9 October 2026"
+      "scholar_citations": 231,
+      "citation_checked": "6 December 2026"
     },
     {
       "title": "Attention-driven LSTM and GRU deep learning techniques for precise water quality prediction in smart aquaculture",
@@ -23,8 +23,21 @@
       "evidence_ids": [
         "E118"
       ],
-      "scholar_citations": 40,
-      "citation_checked": "9 October 2026"
+      "scholar_citations": 44,
+      "citation_checked": "6 December 2026"
+    },
+    {
+      "title": "Accurate Dissolved Oxygen Prediction for Aquaculture Using Stacked Ensemble Machine Learning Model",
+      "type": "Journal article",
+      "status": "Publisher copy, National Academy Science Letters",
+      "dates": "Received 2022-06-12; revised 2022-10-24; accepted 2023-01-04",
+      "confidence": "Verified",
+      "doi": "10.1007/s40009-023-01213-2",
+      "evidence_ids": [
+        "E116"
+      ],
+      "scholar_citations": 14,
+      "citation_checked": "6 December 2026"
     },
     {
       "title": "Water Quality Prediction System Based on Adam Optimised LSTM Neural Network for Aquaculture: A Case Study in Kerala, India",
@@ -37,20 +50,7 @@
         "E102"
       ],
       "scholar_citations": 12,
-      "citation_checked": "9 October 2026"
-    },
-    {
-      "title": "Accurate Dissolved Oxygen Prediction for Aquaculture Using Stacked Ensemble Machine Learning Model",
-      "type": "Journal article",
-      "status": "Publisher copy, National Academy Science Letters",
-      "dates": "Received 2022-06-12; revised 2022-10-24; accepted 2023-01-04",
-      "confidence": "Verified",
-      "doi": "10.1007/s40009-023-01213-2",
-      "evidence_ids": [
-        "E116"
-      ],
-      "scholar_citations": 12,
-      "citation_checked": "9 October 2026"
+      "citation_checked": "6 December 2026"
     },
     {
       "title": "Deep Learning Enhanced Virtual Sensing: A Cost-Effective Approach for Water Quality Monitoring in Aquaculture",
@@ -64,8 +64,8 @@
         "E012"
       ],
       "metadata_source": "https://api.crossref.org/works/10.1109/TAFE.2025.3569481",
-      "scholar_citations": 4,
-      "citation_checked": "9 October 2026"
+      "scholar_citations": 5,
+      "citation_checked": "6 December 2026"
     },
     {
       "title": "ABD-RNN: Attention based Bi-directional Deep Learning Recurrent Neural Networks for Aquaculture Water Quality Prediction",
@@ -79,7 +79,7 @@
         "E016"
       ],
       "scholar_citations": null,
-      "citation_checked": "9 October 2026"
+      "citation_checked": "6 December 2026"
     },
     {
       "title": "Random Forest Regression based Water Quality Prediction for Smart Aquaculture",
@@ -89,7 +89,7 @@
       "confidence": "Verified publisher-deposited metadata and Scholar profile",
       "doi": "10.1109/I3CS58314.2023.10127488",
       "scholar_citations": 14,
-      "citation_checked": "9 October 2026"
+      "citation_checked": "6 December 2026"
     },
     {
       "title": "Water Quality Monitoring and Reporting System for Aquaculture with Solar Energy Harvesting",
@@ -105,7 +105,7 @@
         "E016"
       ],
       "scholar_citations": 12,
-      "citation_checked": "9 October 2026"
+      "citation_checked": "6 December 2026"
     },
     {
       "title": "LSTM and GRU based Accurate Water Quality Prediction for Smart Aquaculture",
@@ -117,8 +117,8 @@
       "evidence_ids": [
         "E103"
       ],
-      "scholar_citations": 10,
-      "citation_checked": "9 October 2026"
+      "scholar_citations": 12,
+      "citation_checked": "6 December 2026"
     },
     {
       "title": "Review on Water Quality Monitoring Systems for Aquaculture",
@@ -131,8 +131,8 @@
         "E104",
         "E016"
       ],
-      "scholar_citations": 9,
-      "citation_checked": "9 October 2026"
+      "scholar_citations": 12,
+      "citation_checked": "6 December 2026"
     },
     {
       "title": "DHRNN: Deep Hybrid Recurrent Neural Networks for Aquaculture Water Quality Prediction",
@@ -146,7 +146,7 @@
         "E012"
       ],
       "scholar_citations": 2,
-      "citation_checked": "9 October 2026"
+      "citation_checked": "6 December 2026"
     },
     {
       "title": "A review on WSN based energy efficient water quality monitoring and reporting systems for aquaculture",
@@ -160,7 +160,7 @@
         "E004"
       ],
       "scholar_citations": null,
-      "citation_checked": "9 October 2026"
+      "citation_checked": "6 December 2026"
     },
     {
       "title": "Scheduling-Based Energy-Efficient Water Quality Monitoring System for Aquaculture",
@@ -174,7 +174,7 @@
         "E016"
       ],
       "scholar_citations": 0,
-      "citation_checked": "9 October 2026"
+      "citation_checked": "6 December 2026"
     }
   ],
   "patents": [

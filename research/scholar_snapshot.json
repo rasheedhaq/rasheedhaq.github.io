@@ -1,21 +1,26 @@
 {
-  "checked": "9 October 2026",
+  "checked": "6 December 2026",
   "source": "https://scholar.google.com/citations?user=ionCr1oAAAAJ&hl=en&pagesize=100",
   "metrics": {
-    "Citations": "344",
+    "Citations": "369",
     "h-index": "8",
-    "i10-index": "7"
+    "i10-index": "8"
   },
   "articles": [
     {
       "title": "Water quality prediction for smart aquaculture using hybrid deep learning models.",
-      "citations": 218,
+      "citations": 231,
       "year": "2022"
     },
     {
       "title": "Attention-driven LSTM and GRU deep learning techniques for precise water quality prediction in smart aquaculture",
-      "citations": 40,
+      "citations": 44,
       "year": "2024"
+    },
+    {
+      "title": "Accurate Dissolved Oxygen Prediction for Aquaculture Using Stacked Ensemble Machine Learning Model: RAH Kozhiparamban et al.",
+      "citations": 14,
+      "year": "2023"
     },
     {
       "title": "Random forest regression based water quality prediction for smart aquaculture",
@@ -23,7 +28,7 @@
       "year": "2023"
     },
     {
-      "title": "Accurate Dissolved Oxygen Prediction for Aquaculture Using Stacked Ensemble Machine Learning Model: RAH Kozhiparamban et al.",
+      "title": "Lstm and gru based accurate water quality prediction for smart aquaculture",
       "citations": 12,
       "year": "2023"
     },
@@ -38,13 +43,8 @@
       "year": "2020"
     },
     {
-      "title": "Lstm and gru based accurate water quality prediction for smart aquaculture",
-      "citations": 10,
-      "year": "2023"
-    },
-    {
       "title": "Review on water quality monitoring systems for aquaculture",
-      "citations": 9,
+      "citations": 12,
       "year": "2019"
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "title": "Deep learning enhanced virtual sensing: A cost-effective approach for water quality monitoring in aquaculture",
-      "citations": 4,
+      "citations": 5,
       "year": "2025"
     },
     {
@@ -83,5 +83,5 @@
       "year": ""
     }
   ],
-  "note": "Profile contains duplicate titles; counts are not summed across duplicate entries."
+  "note": "Scholar lists duplicate titles and one publication with a publisher byline that does not match this profile. That record is excluded from the curated publication list; profile-wide totals remain as Scholar reports them."
 }

@@ -9,7 +9,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent
 SCHOLAR = 'https://scholar.google.com/citations?user=ionCr1oAAAAJ&hl=en&pagesize=100'
-DATE = '9 October 2026'
+DATE = '6 December 2026'
 
 
 def fetch(url):
@@ -39,7 +39,7 @@ def main():
         if title:
             articles.append({'title': title.get_text(strip=True), 'citations': int(cited.get_text(strip=True) or 0) if cited else 0, 'year': year.get_text(strip=True) if year else ''})
     assert metrics and articles
-    snapshot = {'checked': DATE, 'source': SCHOLAR, 'metrics': metrics, 'articles': articles, 'note': 'Profile contains duplicate titles; counts are not summed across duplicate entries.'}
+    snapshot = {'checked': DATE, 'source': SCHOLAR, 'metrics': metrics, 'articles': articles, 'note': 'Scholar lists duplicate titles and one publication with a publisher byline that does not match this profile. That record is excluded from the curated publication list; profile-wide totals remain as Scholar reports them.'}
     (ROOT / 'scholar_snapshot.json').write_text(json.dumps(snapshot, indent=2), encoding='utf-8')
     data = json.loads((ROOT / 'catalogue.json').read_text(encoding='utf-8'))
     crossref = fetch('https://api.crossref.org/works/10.1109/TAFE.2025.3569481').json()['message']
@@ -63,7 +63,7 @@ def main():
         citations = f"{p['scholar_citations']} Scholar citations" if p.get('scholar_citations') is not None else 'Citation count not matched'
         link = f'<a class="button" href="https://doi.org/{p["doi"]}">Read paper / DOI &nearr;</a>' if p.get('doi') else '<span class="label">Publisher link awaiting verification</span>'
         return f'<article class="role"><div class="label">{html.escape(p["type"])} / {citations}</div><h3>{html.escape(p["title"])}</h3><p>{html.escape(p["status"])}</p><p class="date">{html.escape(p["dates"])}</p>{link}</article>'
-    header = f'<div class="stats-panel"><a href="{SCHOLAR}"><strong>{html.escape(metrics.get("Citations", ""))}</strong><span>Scholar citations</span></a><div><strong>{html.escape(metrics.get("h-index", ""))}</strong><span>h-index</span></div><div><strong>{html.escape(metrics.get("i10-index", ""))}</strong><span>i10-index</span></div></div><p class="date">Google Scholar snapshot: {DATE}. Counts change over time.</p><p class="note">Journals are ordered by the matched Scholar citation count, not a claim of scientific quality. Duplicate title entries are not added together; the larger matching entry is shown. Unresolved manuscripts are separate; conferences are below.</p><div class="jump-links"><a href="#journals">Journal articles</a><a href="#manuscripts">Manuscripts</a><a href="#conferences">Conferences</a><a href="{SCHOLAR}">Google Scholar &nearr;</a></div>'
+    header = f'<div class="stats-panel"><a href="{SCHOLAR}"><strong>{html.escape(metrics.get("Citations", ""))}</strong><span>Scholar citations</span></a><div><strong>{html.escape(metrics.get("h-index", ""))}</strong><span>h-index</span></div><div><strong>{html.escape(metrics.get("i10-index", ""))}</strong><span>i10-index</span></div></div><p class="date">Google Scholar snapshot: {DATE}. Counts change over time.</p><p class="note">Journals are ordered by matched Scholar citations, not as a claim of scientific quality. Duplicate title entries are not added together; the larger matching entry is shown. The profile also contains a publication whose publisher byline does not match this profile; it is excluded below, while profile-wide totals remain as Scholar reports them. Unresolved manuscripts are separate; conferences are below.</p><div class="jump-links"><a href="#journals">Journal articles</a><a href="#manuscripts">Manuscripts</a><a href="#conferences">Conferences</a><a href="{SCHOLAR}">Google Scholar &nearr;</a></div>'
     groups = ''.join(f'<section id="{slug}"><h2>{label}</h2>{"".join(render(p) for p in items)}</section>' for slug, label, items in [('journals','Selected journal articles',journals),('manuscripts','Historical manuscripts / outcome unresolved',manuscripts),('conferences','Conferences & proceedings',conferences)])
     page = (ROOT / 'publications.html').read_text(encoding='utf-8')
     page = re.sub(r'<main>.*?(?=<footer>)', lambda _: '<main id="main-content">' + header + groups, page, flags=re.S)

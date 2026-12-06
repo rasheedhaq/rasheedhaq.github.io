@@ -1,10 +1,10 @@
 {
   "latest": {
     "date": "2026-12-06",
-    "source_filename": "Rasheed_Abdul_Haq_AI_ML_Resume_Dec_2026.tex",
-    "import_source_sha256": "88112a2d832fafee2deb5acf8e189fa80fe44deb4e8f82e2d7b34ab57876b217",
-    "source_sha256": "5b82ebe81f91a8f2f553a66823a78a6599a2d6dc14e108e3e35e3025a2d158ae",
-    "pdf_sha256": "1fb1d72eac68cd50978e099febef0fc9e0780f7287c7479a96fd3f9f65d7a12c"
+    "source_filename": "Rasheed_Abdul_Haq_AI_ML_Resume_Dec_2026_r02.tex",
+    "import_source_sha256": "ab09e2168e9b5ec52af0ea4a3a1bfbc03aa2a97540eb9d4faa3b8a0593a7855c",
+    "source_sha256": "ab09e2168e9b5ec52af0ea4a3a1bfbc03aa2a97540eb9d4faa3b8a0593a7855c",
+    "pdf_sha256": "50627f8110505abdd40192204ce00e93698dff9618344b8e2cd8a3b413fc4c73"
   },
   "previous": {
     "date": "2026-11-16",
@@ -37,4 +37,3 @@
     }
   ]
 }
-

@@ -3,13 +3,13 @@
     "date-parts": [
       [
         2026,
-        9,
-        11
+        11,
+        13
       ]
     ],
-    "date-time": "2026-09-11T20:23:41Z",
-    "timestamp": 1789158221056,
-    "version": "build-2803163510"
+    "date-time": "2026-11-13T03:11:46Z",
+    "timestamp": 1794539506803,
+    "version": "4.9.1"
   },
   "reference-count": 39,
   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
@@ -114,7 +114,7 @@
   },
   "page": "486-496",
   "source": "Crossref",
-  "is-referenced-by-count": 3,
+  "is-referenced-by-count": 4,
   "title": [
     "Deep Learning Enhanced Virtual Sensing: A Cost-Effective Approach for Water Quality Monitoring in Aquaculture"
   ],
